@@ -1,4 +1,4 @@
-# Bayesian Inference on the Plackett-Luce Ranking Model
+# Scalable Bayesian Inference for the Plackett-Luce Ranking Model
 <p>
     <a href="https://cran.r-project.org/package=Seurat">
         <img src="https://www.r-pkg.org/badges/version/Seurat"
